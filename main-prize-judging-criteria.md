@@ -14,8 +14,8 @@
 
 - **😲 Wow Factor**
 
-    Does it surprise, delight or impress you? Is it something you'd want to use or share with others?
+    Does it surprise, delight or impress you? Is it something you'd want to use or share with others? Yes, this is subjective — but that's what makes it fun.
 
 ## AI transparency
 
-Use the team's [AIL disclosure](ai-influence-level.md) as context when assessing its work against these criteria, rather than as a score in itself.
+Use the team's [AIL disclosure](ai-influence-level.md) as context when assessing its work against these criteria, rather than as a separate judging criterion.

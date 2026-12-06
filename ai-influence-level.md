@@ -16,7 +16,7 @@ UNIHACK uses AI Influence Levels (AIL) to describe how much generative AI influe
 
 ## Disclosure
 
-Declare the **highest AIL applicable to any part of your project or submission**, including permitted pre-event research. You may optionally provide individual AILs, explanations or other context, including which tools you used.
+Declare the **highest AIL applicable to any part of your project or submission**, including permitted pre-event research. List the AI tools you used as part of your third-party materials declaration. You may optionally provide individual AILs, explanations or other context.
 
 For example, if you wrote your backend yourself (AIL 0) but had AI implement your frontend from a feature brief (AIL 4), declare AIL 4. You could add “Backend: AIL 0; Frontend: AIL 4 (AI implemented the interface from our feature brief)” to distinguish the parts with different levels of AI involvement.
 

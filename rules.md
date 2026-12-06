@@ -45,7 +45,7 @@ If you have any questions or concerns please raise them with a UNIHACK Organiser
 
     You may purchase material, tools and equipment for the competition, but at your own expense. This includes AI tools used.
 
-    You must list all purchased and third-party materials, APIs, and tools in your submission, except AI tools used only to assist creation.
+    You must list all purchased and third-party materials, APIs, and tools in your submission, including AI tools used to create your project.
 
 6. Any code must be published in a repository that is publicly accessible. You must provide this link in your submission. This repository must not require access or permission to be granted (private GitHub repositories will not be accepted).
 
@@ -55,7 +55,7 @@ If you have any questions or concerns please raise them with a UNIHACK Organiser
 
 9. After submissions close, teams cannot modify any part of their codebase unless the team has identified a security issue or a show-stopping bug/issue that needs to be rectified. New features or changes that might substantively affect judging outcomes are not allowed. Notify the Organisers of any such correction.
 
-10. To nominate your project for a category prize, provide a short statement explaining why it is relevant to that prize. Statements must be substantively human-authored; minor proofreading, spelling or accessibility assistance is permitted. UNIHACK may communicate a nomination limit before submissions close. Category statements will not be shown to People's Choice voters.
+10. Some category prizes may require you to provide a short statement explaining why your project should be considered. Statements must be substantively human-authored; minor proofreading, spelling or accessibility assistance is permitted. UNIHACK may communicate a nomination limit before submissions close. Category statements will not be shown to People's Choice voters.
 
 ## Section 3: AI and Code Gen usage
 
@@ -65,7 +65,7 @@ AI and large language models have dramatically impacted how people create applic
 
 2. You must be transparent about AI usage and answer questions about it honestly.
 
-    Declare the highest applicable [AI Influence Level (AIL)](ai-influence-level.md) across all parts of your project and submission. You may optionally provide per-area levels, explanations and details of the tools used. Disclosures will be visible to judges and eligible People's Choice voters.
+    Declare the highest applicable [AI Influence Level (AIL)](ai-influence-level.md) across all parts of your project and submission. You may optionally provide per-area levels and explanations. Disclosures will be visible to judges and eligible People's Choice voters.
 
     AIL alone does not determine prize eligibility or incur an automatic judging penalty.
 
